@@ -1,0 +1,261 @@
+{
+	"info": {
+		"_postman_id": "ai-diviner-api-collection",
+		"name": "AI算命系统API",
+		"description": "AI算命系统的免费API接口集合",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "健康检查",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://175.24.51.154:232/api/health",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"health"
+					]
+				}
+			}
+		},
+		{
+			"name": "八字算命",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"birthDate\": \"1990-01-01\",\n  \"birthTime\": \"12:00\",\n  \"gender\": \"male\",\n  \"name\": \"张三\"\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/bazi/analyze",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"bazi",
+						"analyze"
+					]
+				}
+			}
+		},
+		{
+			"name": "六爻占卜",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"question\": \"我的事业如何？\",\n  \"birthDate\": \"1990-01-01\",\n  \"birthTime\": \"12:00\",\n  \"divinationTime\": \"2024-01-01 10:00:00\"\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/liuyao/divine",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"liuyao",
+						"divine"
+					]
+				}
+			}
+		},
+		{
+			"name": "梅花易数",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"question\": \"我的财运如何？\",\n  \"birthDate\": \"1990-01-01\",\n  \"birthTime\": \"12:00\",\n  \"divinationTime\": \"2024-01-01 10:00:00\"\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/meihua/calculate",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"meihua",
+						"calculate"
+					]
+				}
+			}
+		},
+		{
+			"name": "塔罗牌占卜",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"question\": \"我的感情运势如何？\",\n  \"spreadType\": \"three_card\",\n  \"birthDate\": \"1990-01-01\"\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/tarot/reading",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"tarot",
+						"reading"
+					]
+				}
+			}
+		},
+		{
+			"name": "紫微斗数",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"birthDate\": \"1990-01-01\",\n  \"birthTime\": \"12:00\",\n  \"gender\": \"male\",\n  \"name\": \"张三\"\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/ziwei/analyze",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"ziwei",
+						"analyze"
+					]
+				}
+			}
+		},
+		{
+			"name": "奇门遁甲",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"question\": \"我的事业方向如何？\",\n  \"birthDate\": \"1990-01-01\",\n  \"birthTime\": \"12:00\",\n  \"divinationTime\": \"2024-01-01 10:00:00\"\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/qimen/analyze",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"qimen",
+						"analyze"
+					]
+				}
+			}
+		},
+		{
+			"name": "星座运势",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"constellation\": \"白羊座\",\n  \"date\": \"2024-01-01\"\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/constellation/fortune",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"constellation",
+						"fortune"
+					]
+				}
+			}
+		},
+		{
+			"name": "合盘分析",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"person1\": {\n    \"birthDate\": \"1990-01-01\",\n    \"birthTime\": \"12:00\",\n    \"name\": \"张三\"\n  },\n  \"person2\": {\n    \"birthDate\": \"1992-05-15\",\n    \"birthTime\": \"14:30\",\n    \"name\": \"李四\"\n  }\n}"
+				},
+				"url": {
+					"raw": "http://175.24.51.154:232/api/synastry/analyze",
+					"protocol": "http",
+					"host": [
+						"175.24.51.154"
+					],
+					"port": "232",
+					"path": [
+						"api",
+						"synastry",
+						"analyze"
+					]
+				}
+			}
+		}
+	]
+} 

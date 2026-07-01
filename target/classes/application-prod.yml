@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/ai_diviner?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: aidiviner
+    password: Jlk19971227
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: 
+  web:
+    resources:
+      add-mappings: false
+
+# MyBatis Plus配置
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+server:
+  port: 232
+  servlet:
+    encoding:
+      force: true
+
+# 日志配置
+logging:
+  level:
+    com.letfate.aidiviner: INFO
+    root: WARN
+  file:
+    name: /opt/ai-diviner/logs/app.log 
